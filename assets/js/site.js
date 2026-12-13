@@ -434,6 +434,12 @@ Object.assign(translations.ru,{
 'Czy można zamontować kilka karniszy podczas jednej wizyty?':'Можно установить несколько карнизов за один визит?',
 'Tak. Prześlij liczbę karniszy, ich długości, modele lub instrukcje oraz zdjęcia miejsc montażu. Na tej podstawie potwierdzimy realny zakres i przewidywany czas wizyty.':'Да. Пришлите количество и длину карнизов, их модели или инструкции, а также фотографии мест монтажа. На этой основе подтвердим реальный объём работ и предполагаемую продолжительность визита.'
 });
+Object.assign(translations.en,{
+'Strona nie istnieje':'Page not found','Nie znaleźliśmy tej strony.':'We could not find this page.','Adres może być nieprawidłowy albo strona została przeniesiona. Wróć na stronę główną lub przejdź do listy usług ABIBOK.':'The address may be incorrect or the page may have moved. Return to the homepage or browse the ABIBOK services.','Wróć na stronę główną':'Return to the homepage','Zobacz usługi':'View services'
+});
+Object.assign(translations.ru,{
+'Strona nie istnieje':'Страница не найдена','Nie znaleźliśmy tej strony.':'Мы не нашли эту страницу.','Adres może być nieprawidłowy albo strona została przeniesiona. Wróć na stronę główną lub przejdź do listy usług ABIBOK.':'Адрес может быть указан неверно или страница была перемещена. Вернитесь на главную страницу или перейдите к списку услуг ABIBOK.','Wróć na stronę główną':'Вернуться на главную','Zobacz usługi':'Посмотреть услуги'
+});
 const COOKIE_CONSENT_KEY='abibok-cookie-consent-v1';
 const googleConsent=value=>({ad_storage:value,ad_user_data:value,ad_personalization:value,analytics_storage:value});
 function readCookieConsent(){try{return localStorage.getItem(COOKIE_CONSENT_KEY)}catch{return null}}
